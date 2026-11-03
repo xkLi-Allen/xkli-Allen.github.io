@@ -46,6 +46,7 @@ My research interests center on **Data-centric Graph Intelligence**, including *
 # 🔥 News
 <div class="news-scroll" tabindex="0" role="region" aria-label="News" markdown="1">
 
+* **2026-11**: Five paper are accepted by ***WSDM 2027***.
 * **2026-9**: One paper is accepted by ***NeurIPS 2026***.
 * **2026-9**: One paper is accepted by ***JoS 2026***.
 * **2026-8**: Two paper are accepted by ***ICDM 2026***.
@@ -335,6 +336,37 @@ Henan Sun\#, **Xunkai Li**\#, Zhengyu Wu, Daohan Su, Rong-Hua Li, Guoren Wang
 
 
 ## Co-author
+🎯<img src='https://img.shields.io/badge/WSDM 2027-orange'/> [FedBook: A Unified Federated Graph Foundation Codebook with Intra-domain and Inter-domain Knowledge Modeling](xxx), **[[Code](xxx)]**
+
+Zhengyu Wu, Yinlin Zhu, **Xunkai Li**, Qiu Ziang, Rong-Hua Li, Guoren Wang
+
+- International Conference on Web Search and Data Mining (WSDM), 2027, CCF-B.
+
+🎯<img src='https://img.shields.io/badge/WSDM 2027-orange'/> [FedPG: Prototype-guided Large-scale Federated Graph Learning for Multi-level Heterogeneity](xxx), **[[Code](xxx)]**
+
+Zhengyu Wu, **Xunkai Li**, Yinlin Zhu, Rong-Hua Li, Guoren Wang
+
+- International Conference on Web Search and Data Mining (WSDM), 2027, CCF-B.
+
+🎯<img src='https://img.shields.io/badge/WSDM 2027-orange'/> [Towards Modality-imbalanced Federated Graph Learning: A Data Synthesis-based Approach](xxx), **[[Code](xxx)]**
+
+Zhengyu Wu, Hongchao Qin, **Xunkai Li**, Zekai Chen, Rong-Hua Li
+
+- International Conference on Web Search and Data Mining (WSDM), 2027, CCF-B.
+
+🎯<img src='https://img.shields.io/badge/WSDM 2027-orange'/> [TFPS: A Temporal Filtration-enhanced Positive Sample Set Construction Method for Implicit Collaborative Filtering](xxx), **[[Code](xxx)]**
+
+Jiayi Wu, Zhengyu Wu, **Xunkai Li**, Ronghua Li, Guoren Wang
+
+- International Conference on Web Search and Data Mining (WSDM), 2027, CCF-B.
+
+🎯<img src='https://img.shields.io/badge/WSDM 2027-orange'/> [SAHC-NS: Structure-Aware and Hardness-Calibrated Negative Sampling for Implicit Collaborative Filtering](xxx), **[[Code](xxx)]**
+
+Jiayi Wu, Zhengyu Wu, **Xunkai Li**, Rong-Hua Li, Hongchao Qin, Guoren Wang
+
+- International Conference on Web Search and Data Mining (WSDM), 2027, CCF-B.
+
+
 🎯<img src='https://img.shields.io/badge/NeurIPS 2026-orange'/> [Natural-Language-Guided Protein Generation for Ligand-Binding Design](xxx), **[[Code](xxx)]**
 
 Shumeng Li, **Xunkai Li**, Sirui Zhang, Henan Sun, Xiong Yongfu, YI LIU, Rong-Hua Li, Guoren Wang
