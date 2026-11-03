@@ -439,7 +439,7 @@ Youpeng Hu, **Xunkai Li**, Yujie Wang, Yixuan Wu, Yining Zhao, Chenggang Yan, Ji
 
 
 
-## Co-author (CCF-B)
+## Co-author (CCF-B/SCI Q1)
 🎯<img src='https://img.shields.io/badge/WSDM 2027-orange'/> [FedBook: A Unified Federated Graph Foundation Codebook with Intra-domain and Inter-domain Knowledge Modeling](xxx), **[[Code](xxx)]**
 
 Zhengyu Wu, Yinlin Zhu, **Xunkai Li**, Qiu Ziang, Rong-Hua Li, Guoren Wang
@@ -494,7 +494,7 @@ Jiayi Wu, Zhengyu Wu, **Xunkai Li**, Rong-Hua Li and Guoren Wang
 
 Zhengyu Wu, Boyang Pang, **Xunkai Li**, Yinlin Zhu, Daohan Su, Bowen Fan, Rong-Hua Li, Guoren Wang, Chenghu Zhou
 
-- IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2026, CCF-B.
+- IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2026, CCF-B, SCI Q1.
 
 
 🎯<img src='https://img.shields.io/badge/ICMR 2026-orange'/> [Toward General and Robust LLM-enhanced Text-attributed Graph Learning](https://arxiv.org/abs/2504.02343), **[[Code](xxx)]**
@@ -514,7 +514,7 @@ Zhengyu Wu, Guang Zeng, Huilin Lai, Daohan Su, Jishuo Jia, Yinlin Zhu, **Xunkai 
 
 Xiang Wu, **Xunkai Li**, Rong-Hua Li, Kangfei Zhao, Guoren Wang
 
-- IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2026, CCF-B.
+- IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2026, CCF-B, SCI Q1.
 
 
 🎯<img src='https://img.shields.io/badge/CIKM 2025-orange'/> [DiRW: Path-Aware Digraph Learning for Heterophily](https://arxiv.org/abs/2410.10320), **[[Code](xxx)]**
@@ -535,58 +535,58 @@ Zekai Chen, **Xunkai Li**, Yinlin Zhu, Rong-Hua Li, Guoren Wang
 
 Lianshuai Guo, Zhongzheng Yuan, Xunkai Li, Meixia Qu, and Wenyu Wang,
 
-- Knowledge-Based Systems (KBS) 2026, CCF-B.
+- Knowledge-Based Systems (KBS) 2026, CCF-C, SCI Q1.
 
 
 🎯<img src='https://img.shields.io/badge/ESWA 2026-orange'/> [Generalized Category Discovery in Federated Graph Learning](xxx)
 
 Zhongzheng Yuan, Lianshuai Guo, **Xunkai Li**, Wenyu Wang, Meixia Qu
 
-- Expert Systems with Applications (ESWA) 2026, CCF-B.
+- Expert Systems with Applications (ESWA) 2026, CCF-C, SCI Q1.
 
 🎯<img src='https://img.shields.io/badge/ESWA 2026-orange'/> [FedASU: Attention-guided sensitivity unlearning framework for multi-scenario federated graph unlearning](https://www.sciencedirect.com/science/article/pii/S0957417426011310)
 
 Jiaqi Chao, **Xunkai Li**, Yuming Ai, Meixia Qu
 
-- Expert Systems with Applications (ESWA) 2026, CCF-B.
+- Expert Systems with Applications (ESWA) 2026, CCF-C, SCI Q1.
 
 🎯<img src='https://img.shields.io/badge/KBS 2026-orange'/> [Towards Effective Few-Shot OOD Detection for Text-Attributed Graphs via Topology-Text Consensus Modeling](https://www.sciencedirect.com/science/article/pii/S0950705126004260)
 
 Xu Wang, Yinlin Zhu, **Xunkai Li**, Meixia Qu, Wenyu Wang
 
-- Knowledge-Based Systems (KBS) 2026, CCF-B.
+- Knowledge-Based Systems (KBS) 2026, CCF-C, SCI Q1.
 
 🎯<img src='https://img.shields.io/badge/KBS 2026-orange'/> [FedSA-GCL: A Semi-Asynchronous Federated Graph Learning Framework with Personalized Aggregation and Cluster-Aware Broadcasting](xxxx)
 
 Zhongzheng Yuan, Lianshuai Guo, **Xunkai Li**, Yinlin Zhu, Wenyu Wang, Meixia Qu
 
-- Knowledge-Based Systems (KBS) 2026, CCF-B.
+- Knowledge-Based Systems (KBS) 2026, CCF-C, SCI Q1.
 
 
 🎯<img src='https://img.shields.io/badge/NN 2025-orange'/> [FedPPD: Towards Effective Subgraph Federated Learning via Pseudo Prototype Distillation](https://www.sciencedirect.com/science/article/abs/pii/S0893608025004204)
 
 Qi Lin, Jishuo Jia, Yinlin Zhu, **Xunkai Li**, Bin Jiang, Meixia Qu
 
-- Neural Networks (NN) 2025, CCF-B.
+- Neural Networks (NN) 2025, CCF-B, SCI Q2.
 
 🎯<img src='https://img.shields.io/badge/NN 2023-orange'/> [LoyalDE: Improving The Performance of Graph Neural Networks with Loyal Node Discovery and Emphasis](https://www.sciencedirect.com/science/article/pii/S0893608023002678)
 
 Haotong Wei, Yinlin Zhu, **Xunkai Li**, Bin Jiang
 
-- Neural Networks (NN) 2023, CCF-B.
+- Neural Networks (NN) 2023, CCF-B, SCI Q2.
 
 🎯<img src='https://img.shields.io/badge/IS 2022-orange'/> [Handling Information Loss of Graph Convolutional Networks in Collaborative Filtering](https://www.sciencedirect.com/science/article/pii/S0306437922000448)
 
 Xin Xiong, **Xunkai Li**, Youpeng Hu, Yixuan Wu, Jian Yin
 
-- Information Systems (IS) 2022, CCF-B.
+- Information Systems (IS) 2022, CCF-B, SCI Q3.
 
 
 🎯<img src='https://img.shields.io/badge/KAIS 2022-orange'/> [Graph Relation Embedding Network for Click-through Rate Prediction](https://link.springer.com/article/10.1007/s10115-022-01714-4)
 
 Yixuan Wu, Youpeng Hu, Xin Xiong, **Xunkai Li**, Ronghui Guo, Shuiguang Deng
 
-- Knowledge and Information Systems (KAIS) 2022, CCF-B.
+- Knowledge and Information Systems (KAIS) 2022, CCF-B, SCI Q3.
 
 <!-- # 🎖 Honors and Awards
 
