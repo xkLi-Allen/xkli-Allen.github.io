@@ -335,7 +335,111 @@ Henan Sun\#, **Xunkai Li**\#, Zhengyu Wu, Daohan Su, Rong-Hua Li, Guoren Wang
 
 
 
-## Co-author
+## Co-author (CCF-A)
+
+🎯<img src='https://img.shields.io/badge/NeurIPS 2026-orange'/> [Natural-Language-Guided Protein Generation for Ligand-Binding Design](xxx), **[[Code](xxx)]**
+
+Shumeng Li, **Xunkai Li**, Sirui Zhang, Henan Sun, Xiong Yongfu, YI LIU, Rong-Hua Li, Guoren Wang
+
+- Neural Information Processing Systems (NeurIPS), 2026, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/MM 2026-orange'/> [TMTE: Effective Multimodal Graph Learning with Task-aware Modality and Topology Co-evolution](https://arxiv.org/abs/2603.27723), **[[Code](xxx)]**
+
+Yinlin Zhu, **Xunkai Li**, Di Wu, Wang Luo, Miao Hu, Di Wu
+
+- ACM International Conference on Multimedia (MM), 2026, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/MM 2026-orange'/> [RoleMAG: Learning Neighbor Roles in Multimodal Graphs](https://arxiv.org/abs/2604.12271), **[[Code](xxx)]**
+
+Yilong Zuo, **Xunkai Li**, Zhihan Zhang, Ronghua Li, Guoren Wang
+
+- ACM International Conference on Multimedia (MM), 2026, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/ICML 2026-orange'/> [MagicDock: Toward Docking-oriented De Novo Ligand Design via Gradient Inversion](https://arxiv.org/abs/2510.09020), **[[Code](xxx)]**
+
+Zekai Chen, **Xunkai Li**, Sirui Zhang, Henan Sun, Jia Li, Zhenjun Li, Bing Zhou, Rong-Hua Li, Guoren Wang
+
+- International Conference on Machine Learning (ICML), 2026, CCF-A.
+
+
+🎯<img src='https://img.shields.io/badge/ICML 2026-orange'/> [DANCE: Dynamic, Available, Neighbor-gated Condensation for Federated Text-Attributed Graphs](https://arxiv.org/abs/2601.16519), **[[Code](xxx)]**
+
+Zekai Chen\#, Haodong Lu\#, **Xunkai Li**, Henan Sun, Jia Li, Hongchao Qin, Rong-Hua Li, Guoren Wang
+
+
+- International Conference on Machine Learning (ICML), 2026, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/ICML 2026-orange'/> [Scalable Topology-Preserving Graph Coarsening with Graph Collapse](https://arxiv.org/html/2601.22943), **[[Code](xxx)]**
+
+Xiang Wu, Rong-Hua Li, **Xunkai Li**, Kangfei Zhao, Hongchao Qin, Guoren Wang
+
+- International Conference on Machine Learning (ICML), 2026, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/ACL 2026-orange'/> [AlgBench: To What Extent Do Large Reasoning Models Understand Algorithms?](https://arxiv.org/abs/2601.04996), **[[Code](xxx)]**
+
+Henan Sun\#, Kaichi Yu\#, Yuyao Wang, Bowen Liu, **Xunkai Li**, Rong-Hua Li, Nuo Chen, Jia Li
+
+- The Association for Computational Linguistics (ACL), 2026, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/WWW 2026-orange'/> [Unveiling the Vulnerability of Graph-LLMs: An Interpretable Multi-Dimensional Adversarial Attack on TAGs](https://arxiv.org/abs/2510.12233), **[[Code](xxx)]**
+
+Bowen Fan\#, Zhilin Guo\#, **Xunkai Li**, Yihan Zhou, Bing Zhou, Zhenjun Li, Rong-Hua Li, Guoren Wang
+
+- The Web Conference (WWW), 2026, CCF-A.
+
+
+🎯<img src='https://img.shields.io/badge/TKDE 2026-orange'/> [Effective Bug Detection in Graph Database Engines: An LLM-based Approach](https://ieeexplore.ieee.org/document/11359752), **[[Code](xxx)]**
+
+Jiayi Wu, Zhengyu Wu, **Xunkai Li**, Hongchao Qin, Ronghua Li, Guoren Wang
+
+- IEEE Transactions on Knowledge and Data Engineering (TKDE) 2026, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/NeurIPS 2025-orange'/> [GraphMaster: Automated Graph Synthesis via LLM Agents in Data-Limited Environments](https://arxiv.org/abs/2504.00711), **[[Code](xxx)]**
+
+Enjun Du, **Xunkai Li**, Tian Jin, Zhihan Zhang, Rong-Hua Li, Guoren Wang
+
+- Neural Information Processing Systems (NeurIPS), 2025, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/NeurIPS 2025-orange'/> [OpenGU: A Comprehensive Benchmark for Graph Unlearning](https://arxiv.org/abs/2501.02728), **[[Code](xxx)]**
+
+Bowen Fan, Yuming Ai, **Xunkai Li**, Zhilin Guo, Rong-Hua Li, Guoren Wang
+
+- Neural Information Processing Systems (NeurIPS), 2025, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/IJCAI 2025-orange'/> [Rethinking Federated Graph Learning: A Data Condensation Perspective](https://arxiv.org/abs/2505.02573), **[[Code](https://github.com/xkLi-Allen/FedGM)]**
+
+Hao Zhang, **Xunkai Li**, Yinlin Zhu, Lianglin Hu
+
+- International Joint Conference on Artificial Intelligence (IJCAI), 2025, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/TKDE 2025-orange'/> [Acceleration Algorithms in GNNs: A Survey](https://arxiv.org/abs/2405.04114)
+
+Lu Ma, Zeang Sheng, **Xunkai Li**, Xinyi Gao, Zhezheng Hao, Ling Yang, Wentao Zhang, Bin Cui
+
+- IEEE Transactions on Knowledge and Data Engineering (TKDE) 2025, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/VLDB 2025-orange'/> [Topology-preserving Graph Coarsening: An Elementary Collapse-based Approach](https://www.vldb.org/pvldb/vol17/p4760-li.pdf), **[[Code](https://github.com/Shiina-Mashiro-M/GEC)]**
+
+Yuchen Meng, Rong-Hua Li, Longlong Lin, **Xunkai Li**, Guoren Wang
+
+- International Conference on Very Large Data Bases (VLDB), 2025, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/IJCAI 2024-orange'/> [FedTAD: Topology-aware Data-free Knowledge Distillation for Subgraph Federated Learning](http://arxiv.org/abs/2404.14061), **[[Code](https://github.com/xkLi-Allen/FedTAD)]**
+
+Yinlin Zhu, **Xunkai Li**, Zhengyu Wu, Di Wu, Miao Hu, Rong-Hua Li
+
+- International Joint Conference on Artificial Intelligence (IJCAI), 2024, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/TKDE 2023-orange'/> [Adaptive Hypergraph Auto-Encoder for Relational Data Clustering](https://ieeexplore.ieee.org/document/9525190) **[[code](XXX)]**
+
+Youpeng Hu, **Xunkai Li**, Yujie Wang, Yixuan Wu, Yining Zhao, Chenggang Yan, Jian Yin, Yue Gao
+
+- IEEE Transactions on Knowledge and Data Engineering (TKDE) 2023, CCF-A.
+
+
+
+
+## Co-author (CCF-B)
 🎯<img src='https://img.shields.io/badge/WSDM 2027-orange'/> [FedBook: A Unified Federated Graph Foundation Codebook with Intra-domain and Inter-domain Knowledge Modeling](xxx), **[[Code](xxx)]**
 
 Zhengyu Wu, Yinlin Zhu, **Xunkai Li**, Qiu Ziang, Rong-Hua Li, Guoren Wang
@@ -367,12 +471,6 @@ Jiayi Wu, Zhengyu Wu, **Xunkai Li**, Rong-Hua Li, Hongchao Qin, Guoren Wang
 - International Conference on Web Search and Data Mining (WSDM), 2027, CCF-B.
 
 
-🎯<img src='https://img.shields.io/badge/NeurIPS 2026-orange'/> [Natural-Language-Guided Protein Generation for Ligand-Binding Design](xxx), **[[Code](xxx)]**
-
-Shumeng Li, **Xunkai Li**, Sirui Zhang, Henan Sun, Xiong Yongfu, YI LIU, Rong-Hua Li, Guoren Wang
-
-- Neural Information Processing Systems (NeurIPS), 2026, CCF-A.
-
 🎯<img src='https://img.shields.io/badge/ICDM 2026-orange'/> [Toward Multimodal Graph Foundation Model：A Spectral Based Approach](xxx), **[[Code](xxx)]**
 
 Zhengyu Wu, Xu Wang, Hongchao Qin, **Xunkai Li**, Guang Zeng, Rong-Hua Li, and Guoren Wang
@@ -391,39 +489,6 @@ Jiayi Wu, Zhengyu Wu, **Xunkai Li**, Rong-Hua Li and Guoren Wang
 
 - Conference on Information and Knowledge Management (CIKM), 2026, CCF-B.
 
-🎯<img src='https://img.shields.io/badge/MM 2026-orange'/> [TMTE: Effective Multimodal Graph Learning with Task-aware Modality and Topology Co-evolution](https://arxiv.org/abs/2603.27723), **[[Code](xxx)]**
-
-Yinlin Zhu, **Xunkai Li**, Di Wu, Wang Luo, Miao Hu, Di Wu
-
-- ACM International Conference on Multimedia (MM), 2026, CCF-A.
-
-🎯<img src='https://img.shields.io/badge/MM 2026-orange'/> [RoleMAG: Learning Neighbor Roles in Multimodal Graphs](https://arxiv.org/abs/2604.12271), **[[Code](xxx)]**
-
-Yilong Zuo, **Xunkai Li**, Zhihan Zhang, Ronghua Li, Guoren Wang
-
-- ACM International Conference on Multimedia (MM), 2026, CCF-A.
-
-🎯<img src='https://img.shields.io/badge/ICML 2026-orange'/> [MagicDock: Toward Docking-oriented De Novo Ligand Design via Gradient Inversion](https://arxiv.org/abs/2510.09020), **[[Code](xxx)]**
-
-Zekai Chen, **Xunkai Li**, Sirui Zhang, Henan Sun, Jia Li, Zhenjun Li, Bing Zhou, Rong-Hua Li, Guoren Wang
-
-- International Conference on Machine Learning (ICML), 2026, CCF-A.
-
-
-🎯<img src='https://img.shields.io/badge/ICML 2026-orange'/> [DANCE: Dynamic, Available, Neighbor-gated Condensation for Federated Text-Attributed Graphs](https://arxiv.org/abs/2601.16519), **[[Code](xxx)]**
-
-Zekai Chen\#, Haodong Lu\#, **Xunkai Li**, Henan Sun, Jia Li, Hongchao Qin, Rong-Hua Li, Guoren Wang
-
-
-- International Conference on Machine Learning (ICML), 2026, CCF-A.
-
-
-🎯<img src='https://img.shields.io/badge/ICML 2026-orange'/> [Scalable Topology-Preserving Graph Coarsening with Graph Collapse](https://arxiv.org/html/2601.22943), **[[Code](xxx)]**
-
-Xiang Wu, Rong-Hua Li, **Xunkai Li**, Kangfei Zhao, Hongchao Qin, Guoren Wang
-
-- International Conference on Machine Learning (ICML), 2026, CCF-A.
-
 
 🎯<img src='https://img.shields.io/badge/TNNLS 2026-orange'/> [Towards Unbiased Federated Graph Learning: Label and Topology Perspectives](https://arxiv.org/abs/2504.09963), **[[Code](xxx)]**
 
@@ -439,31 +504,11 @@ Zihao Zhang, **Xunkai Li**@, Rong-Hua Li, Bing Zhou, Zhenjun Li, Guoren Wang
 - International Conference on Multimedia Retrieval (ICMR), 2026, CCF-B.
 
 
-🎯<img src='https://img.shields.io/badge/ACL 2026-orange'/> [AlgBench: To What Extent Do Large Reasoning Models Understand Algorithms?](https://arxiv.org/abs/2601.04996), **[[Code](xxx)]**
-
-Henan Sun\#, Kaichi Yu\#, Yuyao Wang, Bowen Liu, **Xunkai Li**, Rong-Hua Li, Nuo Chen, Jia Li
-
-- The Association for Computational Linguistics (ACL), 2026, CCF-A.
-
-
 🎯<img src='https://img.shields.io/badge/ICME 2026-orange'/> [Toward Model-centric Heterogeneous Federated Graph Learning: A Knowledge-driven Approach](https://arxiv.org/html/2501.12624v2), **[[Code](xxx)]**
 
 Zhengyu Wu, Guang Zeng, Huilin Lai, Daohan Su, Jishuo Jia, Yinlin Zhu, **Xunkai Li**, Rong-Hua Li, Guoren Wang, Chenghu Zhou
 
 - International Conference on Multimedia and Expo (ICME), 2026, CCF-B.
-
-🎯<img src='https://img.shields.io/badge/WWW 2026-orange'/> [Unveiling the Vulnerability of Graph-LLMs: An Interpretable Multi-Dimensional Adversarial Attack on TAGs](https://arxiv.org/abs/2510.12233), **[[Code](xxx)]**
-
-Bowen Fan\#, Zhilin Guo\#, **Xunkai Li**, Yihan Zhou, Bing Zhou, Zhenjun Li, Rong-Hua Li, Guoren Wang
-
-- The Web Conference (WWW), 2026, CCF-A.
-
-
-🎯<img src='https://img.shields.io/badge/TKDE 2026-orange'/> [Effective Bug Detection in Graph Database Engines: An LLM-based Approach](https://ieeexplore.ieee.org/document/11359752), **[[Code](xxx)]**
-
-Jiayi Wu, Zhengyu Wu, **Xunkai Li**, Hongchao Qin, Ronghua Li, Guoren Wang
-
-- IEEE Transactions on Knowledge and Data Engineering (TKDE) 2026, CCF-A.
 
 🎯<img src='https://img.shields.io/badge/TNNLS 2026-orange'/> [ScaDyG: A New Paradigm for Large-scale Dynamic Graph Learning](https://arxiv.org/abs/2501.16002), **[[Code](xxx)]**
 
@@ -471,18 +516,6 @@ Xiang Wu, **Xunkai Li**, Rong-Hua Li, Kangfei Zhao, Guoren Wang
 
 - IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2026, CCF-B.
 
-
-🎯<img src='https://img.shields.io/badge/NeurIPS 2025-orange'/> [GraphMaster: Automated Graph Synthesis via LLM Agents in Data-Limited Environments](https://arxiv.org/abs/2504.00711), **[[Code](xxx)]**
-
-Enjun Du, **Xunkai Li**, Tian Jin, Zhihan Zhang, Rong-Hua Li, Guoren Wang
-
-- Neural Information Processing Systems (NeurIPS), 2025, CCF-A.
-
-🎯<img src='https://img.shields.io/badge/NeurIPS 2025-orange'/> [OpenGU: A Comprehensive Benchmark for Graph Unlearning](https://arxiv.org/abs/2501.02728), **[[Code](xxx)]**
-
-Bowen Fan, Yuming Ai, **Xunkai Li**, Zhilin Guo, Rong-Hua Li, Guoren Wang
-
-- Neural Information Processing Systems (NeurIPS), 2025, CCF-A.
 
 🎯<img src='https://img.shields.io/badge/CIKM 2025-orange'/> [DiRW: Path-Aware Digraph Learning for Heterophily](https://arxiv.org/abs/2410.10320), **[[Code](xxx)]**
 
@@ -496,35 +529,6 @@ Zekai Chen, **Xunkai Li**, Yinlin Zhu, Rong-Hua Li, Guoren Wang
 
 - Conference on Information and Knowledge Management (CIKM), 2025, CCF-B.
 
-🎯<img src='https://img.shields.io/badge/IJCAI 2025-orange'/> [Rethinking Federated Graph Learning: A Data Condensation Perspective](https://arxiv.org/abs/2505.02573), **[[Code](https://github.com/xkLi-Allen/FedGM)]**
-
-Hao Zhang, **Xunkai Li**, Yinlin Zhu, Lianglin Hu
-
-- International Joint Conference on Artificial Intelligence (IJCAI), 2025, CCF-A.
-
-🎯<img src='https://img.shields.io/badge/TKDE 2025-orange'/> [Acceleration Algorithms in GNNs: A Survey](https://arxiv.org/abs/2405.04114)
-
-Lu Ma, Zeang Sheng, **Xunkai Li**, Xinyi Gao, Zhezheng Hao, Ling Yang, Wentao Zhang, Bin Cui
-
-- IEEE Transactions on Knowledge and Data Engineering (TKDE) 2025, CCF-A.
-
-🎯<img src='https://img.shields.io/badge/VLDB 2025-orange'/> [Topology-preserving Graph Coarsening: An Elementary Collapse-based Approach](https://www.vldb.org/pvldb/vol17/p4760-li.pdf), **[[Code](https://github.com/Shiina-Mashiro-M/GEC)]**
-
-Yuchen Meng, Rong-Hua Li, Longlong Lin, **Xunkai Li**, Guoren Wang
-
-- International Conference on Very Large Data Bases (VLDB), 2025, CCF-A.
-
-🎯<img src='https://img.shields.io/badge/IJCAI 2024-orange'/> [FedTAD: Topology-aware Data-free Knowledge Distillation for Subgraph Federated Learning](http://arxiv.org/abs/2404.14061), **[[Code](https://github.com/xkLi-Allen/FedTAD)]**
-
-Yinlin Zhu, **Xunkai Li**, Zhengyu Wu, Di Wu, Miao Hu, Rong-Hua Li
-
-- International Joint Conference on Artificial Intelligence (IJCAI), 2024, CCF-A.
-
-🎯<img src='https://img.shields.io/badge/TKDE 2023-orange'/> [Adaptive Hypergraph Auto-Encoder for Relational Data Clustering](https://ieeexplore.ieee.org/document/9525190) **[[code](XXX)]**
-
-Youpeng Hu, **Xunkai Li**, Yujie Wang, Yixuan Wu, Yining Zhao, Chenggang Yan, Jian Yin, Yue Gao
-
-- IEEE Transactions on Knowledge and Data Engineering (TKDE) 2023, CCF-A.
 
 
 🎯<img src='https://img.shields.io/badge/KBS 2026-orange'/> [Towards Federated Long-Tailed Graph Learning: An Energy-Guided Dual Decoupling Approach](xxx)
