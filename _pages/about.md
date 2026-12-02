@@ -22,14 +22,11 @@ Prior to that, he received his B.Eng. degree in computer science department from
 As an active member of the research team, Xunkai is the organizer or the contributor of scalable graph learning system project [TKDE 2025 SGL](https://github.com/PKU-DAIR/SGL), federated graph learning system project [VLDB 2025 OpenFGL](https://github.com/xkLi-Allen/OpenFGL), graph unlearning system project [NeurIPS 2025 OpenGU](https://github.com/bwfan-bit/OpenGU), directed graph learning system project [TKDE 2026 DcDGL](https://github.com/xkLi-Allen/Awesome-Directed-GNNs), multimodal graph learning system project [ICML 2026 OpenMAG](https://github.com/YUKI-N810/OpenMAG), and federated multimodal graph learning system project [MM 2026 MM-OpenFGL](xxx).
 Meanwhile, he is the Principal Investigator of the <font color=blue>National Natural Science Foundation Youth Student Basic Research Project (2025)</font> and is selected for the <font color=blue>China Association for Science and Technology (CAST) Young Talent Support Program (2025)</font>.
 
-
-
+🌟 🌟 I am on the job market now and am actively seeking research positions in academia or industry. Meanwhile, if you are interested in collaborating with me or want to have a chat, always feel free to contact me through e-mail or WeChat ：）
 
 **Email**: cs.xunkai.li@gmail.com
 
 **Wechat (微信)**: 18045124943
-
-🌟 🌟 If you are interested in collaborating with me or want to have a chat, always feel free to contact me through e-mail or WeChat ：）
 
 My research interests center on **Data-centric Graph Intelligence**, including **Graph Database Theory and Machine Learning**, **Multi-Agent Systems**, **Multimodal Understanding and Generation**, and **AI4Science**, with a focus on constructing and mining graph-structured data that contains deep relational and causal knowledge from emerging multimodal domains. The goal of my work is to bridge the gap between theoretical advancements and practical applications in real-world industrial and scientific scenarios.
 
@@ -46,6 +43,7 @@ My research interests center on **Data-centric Graph Intelligence**, including *
 # 🔥 News
 <div class="news-scroll" tabindex="0" role="region" aria-label="News" markdown="1">
 
+* **2026-12**: Four paper are accepted by ***AAAI 2027***.
 * **2026-11**: Five paper are accepted by ***WSDM 2027***.
 * **2026-9**: One paper is accepted by ***NeurIPS 2026***.
 * **2026-9**: One paper is accepted by ***JoS 2026***.
@@ -337,6 +335,34 @@ Henan Sun\#, **Xunkai Li**\#, Zhengyu Wu, Daohan Su, Rong-Hua Li, Guoren Wang
 
 ## Co-author (CCF-A)
 
+🎯<img src='https://img.shields.io/badge/AAAI 2027-orange'/> [Measuring the Influence of Modality-Specific Node Representations on Graph](xxx), **[[Code](xxx)]**
+
+Xu Wang, **Xunkai Li**, Yinlin Zhu, Rong-Hua Li
+
+- Association for the Advancement of Artificial Intelligence (AAAI), 2027, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/AAAI 2027-orange'/> [FedOGL: Combating Catastrophic Forgetting in Federated Open-World Multimodal Graph Learning](xxx), **[[Code](xxx)]**
+
+Zekai Chen, Haodong Lu, Shihao Li, Weiwei Ji, **Xunkai Li**, Xun Wu, Yinlin Zhu, Rong-Hua Li
+
+- Association for the Advancement of Artificial Intelligence (AAAI), 2027, CCF-A.
+
+🎯<img src='https://img.shields.io/badge/AAAI 2027-orange'/> [BoostFGL: Boosting Fairness in Federated Graph Learning](xxx), **[[Code](xxx)]**
+
+Zekai Chen, Kairui Yang, **Xunkai Li**, Xuaner Chen, Xun Wu, Henan Sun, Jia Li, Rong-Hua Li
+
+- Association for the Advancement of Artificial Intelligence (AAAI), 2027, CCF-A.
+
+
+🎯<img src='https://img.shields.io/badge/AAAI 2027-orange'/> [OpenRTAG: A Comprehensive Benchmark for Robust Text-Attributed Graph Learning under Data Quality Degradation](xxx), **[[Code](xxx)]**
+
+Yuze Dai, Zhihan Zhang, Yan Zhao, Ruoyu Wu, **Xunkai Li**, Zekai Chen, Qiangqiang Dai, Hongchao Qin, Rong-Hua Li
+
+- Association for the Advancement of Artificial Intelligence (AAAI), 2027, CCF-A.
+
+
+
+
 🎯<img src='https://img.shields.io/badge/NeurIPS 2026-orange'/> [Natural-Language-Guided Protein Generation for Ligand-Binding Design](xxx), **[[Code](xxx)]**
 
 Shumeng Li, **Xunkai Li**, Sirui Zhang, Henan Sun, Xiong Yongfu, YI LIU, Rong-Hua Li, Guoren Wang
@@ -621,7 +647,7 @@ Yixuan Wu, Youpeng Hu, Xin Xiong, **Xunkai Li**, Ronghui Guo, Shuiguang Deng
 - Conference Reviewers: 
   - ICML, ICLR, NeurIPS, KDD, WWW, MM, AISTATS, AAAI (SPC), IJCAI
 - Journal Reviewers: 
-  - TPAMI, TKDE, IoT, TIFS, TKDD, TNNLS, TBD, TDSC
+  - CSUR, TPAMI, TKDE, TIFS, TKDD, TNNLS, TBD, TDSC
   
 
 # 💻 Internships
