@@ -22,7 +22,7 @@ Prior to that, he received his B.Eng. degree in computer science department from
 As an active member of the research team, Xunkai is the organizer or the contributor of scalable graph learning system project [TKDE 2025 SGL](https://github.com/PKU-DAIR/SGL), federated graph learning system project [VLDB 2025 OpenFGL](https://github.com/xkLi-Allen/OpenFGL), graph unlearning system project [NeurIPS 2025 OpenGU](https://github.com/bwfan-bit/OpenGU), directed graph learning system project [TKDE 2026 DcDGL](https://github.com/xkLi-Allen/Awesome-Directed-GNNs), multimodal graph learning system project [ICML 2026 OpenMAG](https://github.com/YUKI-N810/OpenMAG), and federated multimodal graph learning system project [MM 2026 MM-OpenFGL](xxx).
 Meanwhile, he is the Principal Investigator of the <font color=blue>National Natural Science Foundation Youth Student Basic Research Project (2025)</font> and is selected for the <font color=blue>China Association for Science and Technology (CAST) Young Talent Support Program (2025)</font>.
 
-🌟 🌟 I am on the job market now and am actively seeking research positions in academia or industry. Meanwhile, if you are interested in collaborating with me or want to have a chat, always feel free to contact me through e-mail or WeChat ：）
+🌟 🌟 <font color=blue>I am on the job market now and am actively seeking research positions in academia or industry. Meanwhile, if you are interested in collaborating with me or want to have a chat, always feel free to contact me through e-mail or WeChat ：）</font>
 
 **Email**: cs.xunkai.li@gmail.com
 
